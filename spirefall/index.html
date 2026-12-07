@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>SPIREFALL</title>
+<title>스파이어폴 (SPIREFALL)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0d0f'/%3E%3Cpath d='M8 2 L12 14 H4 Z' fill='%23ffd9a0'/%3E%3C/svg%3E">
 <style>
@@ -34,37 +34,40 @@
   #endcard .stats { font: 16px/1.8 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 2px; text-shadow: 0 1px 6px #000; opacity: 0.92; }
   #endcard .credits { font-size: 14px; letter-spacing: 3px; margin-top: 34px; opacity: 0.75; text-shadow: 0 1px 6px #000; }
   #endcard .go { font-size: 18px; letter-spacing: 4px; margin-top: 30px; animation: pulse 1.6s infinite; text-shadow: 0 1px 6px #000; }
+  #title h1,#title .sub,#title .go,#banner .b1,#banner .b2,#prompt,#pause,#pause .small,#endcard h1,#endcard .sub,#endcard .go,#endcard .stats,#endcard .credits{letter-spacing:1px !important}
+  #title h1,#endcard h1{letter-spacing:6px !important}
+  html{font-family:Georgia,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",serif}
 </style>
   <script type="module" crossorigin src="./assets/index-CbswP9tt.js"></script>
 </head>
 <body>
 <canvas id="game"></canvas>
 <div id="title">
-  <h1>SPIREFALL</h1>
-  <div class="sub">REACH THE SUMMIT SHRINE BEFORE THE MOUNTAIN FALLS</div>
-  <div class="go">PRESS SPACE TO BEGIN</div>
+  <h1>스파이어폴</h1>
+  <div class="sub">산이 무너지기 전에 정상의 사당에 도달하세요</div>
+  <div class="go">스페이스 키를 눌러 시작</div>
 </div>
 <div id="controls" style="display:none">
-  <b>KEYBOARD</b><br>
-  <b>W A S D</b> / arrows &nbsp;move<br>
-  <b>SPACE</b> jump · press again in the air to double jump<br>
-  <b>SHIFT</b> sprint<br>
-  <b>Q / E</b> or drag mouse &nbsp;turn camera<br>
-  <b>W</b> at a ledge &nbsp;climb up · <b>S</b> drop<br>
-  <b>ESC</b> pause · <b>R</b> restart from checkpoint · <b>M</b> mute<br>
-  <b>GAMEPAD</b><br>
-  left stick move · right stick camera · <b>A</b> jump · <b>X / RB</b> sprint · <b>START</b> pause
+  <b>키보드</b><br>
+  <b>W A S D</b> / 방향키 &nbsp;이동<br>
+  <b>SPACE</b> 점프 · 공중에서 한 번 더 누르면 2단 점프<br>
+  <b>SHIFT</b> 달리기<br>
+  <b>Q / E</b> 또는 마우스 드래그 &nbsp;카메라 회전<br>
+  <b>W</b> 턱에서 &nbsp;기어오르기 · <b>S</b> 내려오기<br>
+  <b>ESC</b> 일시정지 · <b>R</b> 체크포인트에서 다시 시작 · <b>M</b> 음소거<br>
+  <b>게임패드</b><br>
+  왼쪽 스틱 이동 · 오른쪽 스틱 카메라 · <b>A</b> 점프 · <b>X / RB</b> 달리기 · <b>START</b> 일시정지
 </div>
 <div id="hud"><span id="hud-text"></span></div>
 <div id="banner"></div>
 <div id="prompt"></div>
-<div id="pause">PAUSED<div class="small">SPACE / START TO RESUME &nbsp;·&nbsp; R TO RESTART FROM CHECKPOINT</div></div>
+<div id="pause">일시정지<div class="small">SPACE / START 로 계속 &nbsp;·&nbsp; R 로 체크포인트에서 다시 시작</div></div>
 <div id="endcard">
-  <h1>SPIREFALL</h1>
-  <div class="sub">THE BELL RINGS · THE MOUNTAIN IS AT REST</div>
+  <h1>스파이어폴</h1>
+  <div class="sub">종이 울리고 · 산은 고요해졌습니다</div>
   <div class="stats" id="endstats"></div>
-  <div class="credits">A GAME BUILT IN A DAY · THREE.JS · BLENDER · PROCEDURAL ART, SCORE AND SOUND</div>
-  <div class="go" id="endgo">PRESS SPACE TO RETURN</div>
+  <div class="credits">하루 만에 만든 게임 · THREE.JS · BLENDER · 절차적 그래픽, 음악, 사운드</div>
+  <div class="go" id="endgo">스페이스 키를 눌러 돌아가기</div>
 </div>
 <div id="fade"></div>
 </body>
