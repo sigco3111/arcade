@@ -15,6 +15,18 @@
 | [얼음 동굴](https://sigco3111.github.io/arcade/ice-cave/) | 빙하 동굴 산책 | 화면 텍스트 없음 (제목만) |
 | [살아있는 디오라마](https://sigco3111.github.io/arcade/dioramas/) | 상호작용하는 미니어처 세계 4종 | 장면 이름, 부제, 버튼 |
 
+## 스크린샷
+
+| 허브 | 스파이어폴 |
+|---|---|
+| ![허브](screenshots/hub.jpg) | ![스파이어폴](screenshots/spirefall.jpg) |
+| **셰어워터 스카이 레이스** | **골든아워 하울** |
+| ![셰어워터](screenshots/shearwater.jpg) | ![골든아워 하울](screenshots/golden-hour-haul.jpg) |
+| **살아있는 디오라마** | |
+| ![디오라마](screenshots/dioramas.jpg) | |
+
+(헤드리스 Chrome으로 한국어 배포본을 캡처했습니다. 돈라인 랠리, 퍼들 월드, 폭풍, 얼음 동굴은 캡처 환경에서 렌더링되지 않아 생략했습니다.)
+
 ## 알아둘 점
 
 - 데스크톱 브라우저와 키보드에서 가장 잘 동작합니다 (일부 게임은 게임패드 지원).
